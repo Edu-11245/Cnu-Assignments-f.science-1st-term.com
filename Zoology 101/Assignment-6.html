@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Assignment 6</title><style>*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Tahoma,Arial,sans-serif;background:#f4f1fa;color:#222;line-height:1.55}header{background:linear-gradient(135deg,#6a2fa8,#a23bc4);color:#fff;padding:22px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.badge{background:#c6f400;color:#4a1a7a;font-weight:800;border-radius:8px;padding:4px 14px;font-size:1.3rem}.num{font-size:2.4rem;font-weight:800}h1{margin:0;font-size:1.15rem;font-weight:600;flex:1;min-width:240px}main{max-width:1100px;margin:18px auto;padding:0 12px}.wrap{background:#fff;border-radius:10px;box-shadow:0 2px 8px #0002;overflow:hidden}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;padding:14px}.card{border:1px solid #d9cfee;border-radius:10px;padding:8px;text-align:center;background:#fcfbff}.card h2{margin:4px 0 0;font-size:1.1rem;color:#4a1a7a}.card p{margin:0;font-size:.8rem;color:#666}svg{width:100%;height:auto}svg text{font:11px Segoe UI,Arial,sans-serif;fill:#222}.k{font-size:10px!important}.keys{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;padding:4px 14px 10px;font-size:.85rem}.keys i{display:inline-block;width:14px;height:14px;border:1px solid #333;border-radius:3px;vertical-align:-2px;margin-right:5px}.legend{padding:10px 16px 16px;font-size:.9rem;border-top:1px solid #eee}footer{text-align:center;color:#777;font-size:.8rem;padding:16px}</style></head><body>
+<header><span class="badge">Assignment</span><span class="num">6</span><h1>Draw a well-labeled diagram illustrating the water canal systems in sponges</h1></header>
+<main><div class="wrap">
+<div class="grid">
+
+<div class="card"><h2>Ascon type</h2><p>Simplest: one central spongocoel</p>
+<svg viewBox="0 0 300 430" role="img" aria-label="Ascon sponge">
+<defs>
+<marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#1f6fd0"/></marker>
+<pattern id="ch" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="3" fill="#f08fb7" stroke="#8a1f55" stroke-width=".7"/></pattern>
+<g id="asc"><rect x="70" y="110" width="50" height="270" fill="#f1d9a8" stroke="#333" stroke-width="2"/><rect x="104" y="110" width="16" height="270" fill="url(#ch)"/>
+<rect x="70" y="168" width="50" height="12" fill="#dff0ff" stroke="#333"/><rect x="70" y="248" width="50" height="12" fill="#dff0ff" stroke="#333"/><rect x="70" y="328" width="50" height="12" fill="#dff0ff" stroke="#333"/>
+<path d="M25 174H66M25 254H66M25 334H66" stroke="#1f6fd0" stroke-width="2.5" fill="none" marker-end="url(#a1)"/></g>
+</defs>
+<rect x="120" y="110" width="60" height="270" fill="#dff0ff"/>
+<use href="#asc"/><use href="#asc" transform="translate(300 0) scale(-1 1)"/>
+<rect x="70" y="380" width="160" height="14" fill="#f1d9a8" stroke="#333" stroke-width="2"/>
+<path d="M150 330V70" stroke="#1f6fd0" stroke-width="2.5" fill="none" marker-end="url(#a1)"/>
+<text x="150" y="40" text-anchor="middle" font-weight="700">Osculum</text><text x="150" y="54" text-anchor="middle" class="k">(water out)</text>
+<text x="10" y="156" class="k">Ostia (water in)</text>
+<text x="238" y="190" class="k">Choanocytes</text><path d="M236 188L216 200" stroke="#555"/>
+<text x="238" y="130" class="k">Body wall</text><path d="M236 128L222 140" stroke="#555"/>
+<text x="150" y="285" text-anchor="middle" class="k" font-weight="700" style="fill:#1f6fd0">Spongocoel</text>
+<text x="150" y="414" text-anchor="middle" class="k">Flow: ostia → spongocoel → osculum</text>
+</svg></div>
+
+<div class="card"><h2>Sycon type</h2><p>Folded wall: radial canals</p>
+<svg viewBox="0 0 300 430" role="img" aria-label="Sycon sponge">
+<defs>
+<marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#1f6fd0"/></marker>
+<g id="syc"><rect x="50" y="110" width="70" height="270" fill="#f1d9a8" stroke="#333" stroke-width="2"/>
+<g stroke="#333"><rect x="50" y="140" width="50" height="22" fill="#dff0ff"/><rect x="50" y="220" width="50" height="22" fill="#dff0ff"/><rect x="50" y="300" width="50" height="22" fill="#dff0ff"/>
+<rect x="70" y="180" width="50" height="22" fill="#fbd0e2"/><rect x="70" y="260" width="50" height="22" fill="#fbd0e2"/><rect x="70" y="340" width="50" height="22" fill="#fbd0e2"/></g>
+<g fill="url(#ch)"><rect x="72" y="182" width="46" height="18"/><rect x="72" y="262" width="46" height="18"/><rect x="72" y="342" width="46" height="18"/></g>
+<g fill="#dff0ff"><rect x="82" y="162" width="8" height="18"/><rect x="82" y="202" width="8" height="18"/><rect x="82" y="242" width="8" height="18"/><rect x="82" y="282" width="8" height="18"/><rect x="82" y="322" width="8" height="18"/></g>
+<path d="M18 151H46M18 231H46M18 311H46" stroke="#1f6fd0" stroke-width="2.5" fill="none" marker-end="url(#a2)"/></g>
+</defs>
+<rect x="120" y="110" width="60" height="270" fill="#dff0ff"/>
+<use href="#syc"/><use href="#syc" transform="translate(300 0) scale(-1 1)"/>
+<rect x="50" y="380" width="200" height="14" fill="#f1d9a8" stroke="#333" stroke-width="2"/>
+<path d="M150 330V70" stroke="#1f6fd0" stroke-width="2.5" fill="none" marker-end="url(#a2)"/>
+<text x="150" y="40" text-anchor="middle" font-weight="700">Osculum</text><text x="150" y="54" text-anchor="middle" class="k">(water out)</text>
+<text x="150" y="150" text-anchor="middle" class="k" font-weight="700" style="fill:#1f6fd0">Spongocoel</text>
+<text x="4" y="132" class="k">Ostia</text><text x="4" y="122" class="k"></text>
+<text x="4" y="396" class="k">Incurrent canal</text><text x="4" y="408" class="k" style="fill:#1f6fd0">(blue, blind end)</text>
+<text x="196" y="270" class="k">Radial canal</text><text x="196" y="282" class="k" style="fill:#b0306b">(choanocytes)</text><path d="M194 272L170 270" stroke="#555"/>
+<text x="196" y="206" class="k">Apopyle</text><path d="M194 204L122 192" stroke="#555"/>
+<text x="196" y="226" class="k">Prosopyle</text><path d="M194 224L92 211" stroke="#555"/>
+<text x="150" y="424" text-anchor="middle" class="k">Flow: incurrent → prosopyle → radial → apopyle → spongocoel</text>
+</svg></div>
+
+<div class="card"><h2>Leucon type</h2><p>Most complex: no spongocoel</p>
+<svg viewBox="0 0 300 430" role="img" aria-label="Leucon sponge">
+<defs>
+<marker id="a3" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#1f6fd0"/></marker>
+<pattern id="ch3" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.6" fill="#f08fb7" stroke="#8a1f55" stroke-width=".7"/></pattern>
+<g id="leu"><g stroke="#1f6fd0" stroke-width="5" fill="none"><path d="M45 170H75M45 255H75M45 335H75"/><path d="M117 170H140M117 255H140M117 335H140"/></g>
+<g stroke="#333" stroke-width="1.5"><circle cx="95" cy="170" r="22" fill="#fbd0e2"/><circle cx="95" cy="255" r="22" fill="#fbd0e2"/><circle cx="95" cy="335" r="22" fill="#fbd0e2"/></g>
+<g fill="url(#ch3)"><circle cx="95" cy="170" r="19"/><circle cx="95" cy="255" r="19"/><circle cx="95" cy="335" r="19"/></g>
+<path d="M14 170H41M14 255H41M14 335H41" stroke="#1f6fd0" stroke-width="2.5" fill="none" marker-end="url(#a3)"/></g>
+</defs>
+<rect x="45" y="110" width="210" height="270" rx="40" fill="#f1d9a8" stroke="#333" stroke-width="2"/>
+<rect x="140" y="95" width="20" height="270" fill="#dff0ff" stroke="#333"/>
+<use href="#leu"/><use href="#leu" transform="translate(300 0) scale(-1 1)"/>
+<path d="M150 330V70" stroke="#1f6fd0" stroke-width="2.5" fill="none" marker-end="url(#a3)"/>
+<text x="150" y="40" text-anchor="middle" font-weight="700">Osculum</text><text x="150" y="54" text-anchor="middle" class="k">(water out)</text>
+<text x="4" y="150" class="k">Ostia</text>
+<text x="205" y="150" class="k">Flagellated</text><text x="205" y="162" class="k">chamber</text><path d="M203 158L118 170" stroke="#555"/>
+<text x="205" y="225" class="k">Excurrent</text><text x="205" y="237" class="k">canal</text><path d="M203 232L160 232" stroke="#555"/>
+<text x="4" y="212" class="k" style="fill:#1f6fd0">Incurrent</text><text x="4" y="224" class="k" style="fill:#1f6fd0">canals</text>
+<text x="150" y="414" text-anchor="middle" class="k">No spongocoel</text>
+</svg></div>
+
+</div>
+<div class="keys"><span><i style="background:#dff0ff"></i>Water canal / space</span><span><i style="background:#fbd0e2"></i>Choanocytes (collar cells)</span><span><i style="background:#f1d9a8"></i>Body wall</span><span style="color:#1f6fd0"><b>→</b> Water flow</span></div>
+<div class="legend"><b>Ascon:</b> simplest; spongocoel lined with choanocytes (<i>Leucosolenia</i>). <b>Sycon:</b> wall folded; choanocytes only in radial canals (<i>Sycon</i>/<i>Scypha</i>). <b>Leucon:</b> most complex; many small flagellated chambers, no spongocoel (<i>Spongilla</i>).</div>
+</div></main><footer>Invertebrates – Assignment 6</footer></body></html>
